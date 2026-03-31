@@ -1,0 +1,128 @@
+
+.root-pane {
+    -fx-background-color: #f5f5f5;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+
+.header {
+    -fx-background-color: #e65c00;
+    -fx-padding: 20px;
+    -fx-alignment: center;
+}
+.header-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.header-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #ffe0cc;
+}
+
+
+.center-box {
+    -fx-padding: 20px;
+}
+
+
+.menu-box {
+    -fx-background-color: white;
+    -fx-padding: 15px;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 2);
+    -fx-min-width: 320px;
+}
+
+
+.order-box {
+    -fx-background-color: white;
+    -fx-padding: 15px;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 2);
+    -fx-min-width: 280px;
+}
+
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-padding: 0 0 8px 0;
+}
+
+
+.menu-item {
+    -fx-alignment: center-left;
+    -fx-spacing: 10px;
+    -fx-padding: 8px;
+    -fx-background-color: #fff8f5;
+    -fx-background-radius: 6px;
+}
+.item-label {
+    -fx-font-size: 14px;
+    -fx-min-width: 120px;
+}
+.item-price {
+    -fx-font-size: 13px;
+    -fx-text-fill: #e65c00;
+    -fx-font-weight: bold;
+    -fx-min-width: 60px;
+}
+
+
+.add-btn {
+    -fx-background-color: #e65c00;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-padding: 4px 12px;
+}
+.add-btn:hover {
+    -fx-background-color: #cc5200;
+}
+
+.clear-btn {
+    -fx-background-color: #999999;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+    -fx-padding: 8px 20px;
+}
+.clear-btn:hover { -fx-background-color: #777777; }
+
+.order-btn {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+    -fx-padding: 8px 20px;
+}
+.order-btn:hover { -fx-background-color: #1e8449; }
+
+
+.order-list {
+    -fx-background-color: #fafafa;
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-pref-height: 200px;
+}
+
+
+.total-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #27ae60;
+    -fx-padding: 5px 0 0 0;
+}
+
+
+.footer {
+    -fx-padding: 15px 20px;
+    -fx-alignment: center-right;
+    -fx-background-color: #eeeeee;
+}

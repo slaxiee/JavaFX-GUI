@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.gui.NumberCounter.CounterController"
+      spacing="20" alignment="CENTER"
+      style="-fx-padding: 40; -fx-background-color: #f5f5f5;">
+
+
+    <Label text="🔢 Number Counter"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+
+    <Label fx:id="counterLabel" text="0"
+           style="-fx-font-size: 60px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+
+
+    <HBox spacing="15" alignment="CENTER">
+        <Button text="➕ Increment" onAction="#increment" styleClass="inc-btn"/>
+        <Button text="➖ Decrement" onAction="#decrement" styleClass="dec-btn"/>
+    </HBox>
+
+    <Button text="🔄 Reset" onAction="#reset" styleClass="reset-btn" maxWidth="Infinity"/>
+
+</VBox>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.gui.SimpleCalculator.CalculatorController"
+      spacing="8" alignment="CENTER"
+      style="-fx-padding: 20; -fx-background-color: #1e1e2e;">
+
+
+    <Label fx:id="displayLabel" text="0"
+           maxWidth="Infinity" alignment="CENTER_RIGHT"
+           style="-fx-font-size: 36px; -fx-font-weight: bold;
+                  -fx-text-fill: white; -fx-background-color: #2e2e3e;
+                  -fx-padding: 15; -fx-background-radius: 8;"/>
+
+
+    <HBox spacing="8">
+        <Button text="C"  onAction="#btnClear"     maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="⌫"  onAction="#btnBackspace"  maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="÷"  onAction="#btnDivide"     maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="×"  onAction="#btnMultiply"   maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+
+    <HBox spacing="8">
+        <Button text="7" onAction="#btn7" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="8" onAction="#btn8" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="9" onAction="#btn9" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="-" onAction="#btnSubtract" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+
+    <HBox spacing="8">
+        <Button text="4" onAction="#btn4" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="5" onAction="#btn5" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="6" onAction="#btn6" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="+" onAction="#btnAdd" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+
+    <HBox spacing="8">
+        <Button text="1" onAction="#btn1" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="2" onAction="#btn2" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="3" onAction="#btn3" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="=" onAction="#btnEquals" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+
+    <HBox spacing="8">
+        <Button text="0" onAction="#btn0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Button text="." onAction="#btnDot" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+</VBox>
